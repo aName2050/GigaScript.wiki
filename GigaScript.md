@@ -35,7 +35,7 @@ const varName = value;
 > Constant variables must have a value when declared.
 
 ### Reassigning Mutable Variables
-> [!IMPORTANT]
+> [!CAUTION]
 > Constant variables cannot be reassigned!
 ```gigascript
 varName = newValue
