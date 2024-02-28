@@ -43,6 +43,14 @@ varName = newValue
 > [!NOTE]
 > Reassignments shouldn't end with a semicolon ";".
 
+### Accessing Variables
+To access a variable, simply reference it using the variable name.
+
+```gigascript
+varName
+```
+`varName` should be the name of your variable. You can use `varName` anywhere in your code. For examples, see [examples](https://github.com/aName2050/GigaScript/wiki/GigaScript#Examples).
+
 ## Functions
 
 Functions are very useful when you want to repeat the same task multiple times in different parts of your code.
