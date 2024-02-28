@@ -73,26 +73,28 @@ funcName(params)
 
 These are reserved keywords in GigaScript that cannot be the names of any class, function, or variable.
 
-- `let`
-- `const`
-- `func`
-- `class`
-- `true`
-- `false`
-- `undefined`
-- `new`
-- `null`
-- `private`
-- `public`
-- `if`
-- `else`
-- `while`
-- `for`
-- `continue`
-- `break`
-- `import`
-- `export`
-- `from`
+```
+let
+const
+func
+class
+true
+false
+undefined
+new
+null
+private
+public
+if
+else
+while
+for
+continue
+break
+import
+export
+from
+```
 
 > [!CAUTION]
 > Using any of these keywords as a class, function, or variable identifier **will** result in an error!
