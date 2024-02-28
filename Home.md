@@ -11,3 +11,6 @@ The boring version of GigaScript...
 ## .gsx <img src="https://github.com/aName2050/GigaScript/blob/main/assets/GigaScript-X.png" />
 
 The cool version of GigaScript!
+
+## Run GigaScript and GigaScript-X
+You can learn how to run GigaScript and GigaScript-X on your machine [here](https://github.com/aName2050/GigaScript/wiki/Run-GigaScript-or-GigaScript%E2%80%90X).
