@@ -43,6 +43,32 @@ varName = newValue
 > [!NOTE]
 > Reassignments shouldn't end with a semicolon ";".
 
+## Functions
+
+Functions are very useful when you want to repeat the same task multiple times in different parts of your code.
+
+### Declaring Functions
+
+```gigascript
+func funcName(params) {
+    *code*
+}
+```
+`funcName` could be any name following these naming rules:
+- Cannot start with a number
+- Must start a **letter** or an **underscore "_"**.
+`params` can be any length of parameters you need passed into your function, or no parameters at all, following the same naming rules as above.
+
+### Calling Functions
+
+```gigascript
+funcName(params)
+```
+`funcName` could be any name following these naming rules:
+- Cannot start with a number
+- Must start a **letter** or an **underscore "_"**.
+`params` can be any length of parameters you need passed into your function, or no parameters at all, following the same naming rules as above.
+
 # Reserved Keywords
 
 These are reserved keywords in GigaScript that cannot be the names of any class, function, or variable.
