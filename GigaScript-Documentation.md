@@ -77,6 +77,86 @@ funcName(params)
 - Must start a **letter** or an **underscore "_"**.
 `params` can be any length of parameters you need passed into your function, or no parameters at all, following the same naming rules as above.
 
+## Classes
+
+### Declaring a new Class
+
+```gigascript
+class ClassName(){
+   public publicProp = "this can be any value";
+   private privateProp = "this can be any value but can't be accessed outside of the class";
+
+   public publicMethod(params){
+      code (See [Functions](https://github.com/aName2050/GigaScript/wiki/GigaScript-Documentation#Functions) for more info on functions.)
+   }
+
+   private privateMethod(params){
+      code (See [Functions](https://github.com/aName2050/GigaScript/wiki/GigaScript-Documentation#Functions) for more info on functions.)
+   }
+}
+```
+`ClassName` can be any name, while still following these naming rules:
+- Cannot start with a number
+- Must start a **letter** or an **underscore "_"**.
+`public` properties and methods can be accessed when a new class instance is created.
+`private` properties and methods cannot be accessed when a new class instance is created.
+
+### Creating a new Instance of a Class
+
+```gigascript
+let className = new ClassName();
+```
+`ClassName` is the name of your class.
+`new ClassName()` will create a new object containing all the class's public properties and methods.
+
+### Accessing a Class's Public Properties and Methods
+
+1. Create a new instance of the class and set it as the value of any [variable](https://github.com/aName2050/GigaScript/wiki/GigaScript-Documentation#Variables).
+```gigascript
+let aCoolClass = new ClassName();
+```
+2. Access the public properties and methods of the class as if you were accessing the properties of an object.
+```gigascript
+aCoolClass.publicProp
+aCoolClass.publicMethod(params)
+```
+
+## Conditional Statements
+`condition` is where you would check if a condition is true. See [examples](https://github.com/aName2050/GigaScript/wiki/GigaScript-Documentation#Examples).
+
+### If Statement
+
+```gigascript
+if(condition) {
+   code
+}
+```
+
+### If-Else Statement
+
+```gigascript
+if(condition) {
+   code
+} else {
+   code
+}
+```
+
+### If-Else If-...-Else Statement
+
+```gigascript
+if(condition) {
+   code
+} else if (other_condition) {
+   code
+} else {
+   code
+}
+```
+
+> [!TIP]
+> You don't need to include an `else` statement in every conditional statement.
+
 # Reserved Keywords
 
 These are reserved keywords in GigaScript that cannot be the names of any class, function, or variable.
