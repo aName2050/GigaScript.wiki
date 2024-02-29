@@ -8,13 +8,13 @@ There are two forms of this language, ***.g** and ***.gsx**. ***.g** files use t
 
 The boring version of GigaScript...
 
-[GigaScript Documentation](https://github.com/aName2050/GigaScript/wiki/GigaScript)
+[GigaScript Documentation](https://github.com/aName2050/GigaScript/wiki/GigaScript-Documentation)
 
 ## .gsx <img src="https://github.com/aName2050/GigaScript/blob/main/assets/GigaScript-X.png" /> (GigaScript-X)
 
 The cool version of GigaScript!
 
-[GigaScript-X Documentation](https://github.com/aName2050/GigaScript/wiki/GigaScript%E2%80%90X)
+[GigaScript-X Documentation](https://github.com/aName2050/GigaScript/wiki/GigaScript-X-Documentation)
 
 ## Run GigaScript and GigaScript-X
 You can learn how to run GigaScript and GigaScript-X on your machine [here](https://github.com/aName2050/GigaScript/wiki/Run-GigaScript-or-GigaScript%E2%80%90X).
