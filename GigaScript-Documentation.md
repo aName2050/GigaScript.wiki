@@ -298,12 +298,12 @@ print(aCoolObject.complex)
 
 ### How Example Script 1 Works
 
-1. **Create** a **mutable** variable called `x` with the value of `32`.
-2. **Create** a **constant** variable called `aCoolObject` with the value of { x, z: 64, complex: { foo: "bar" } }`.
+1. **Declare** a **mutable** variable called `x` with the value of `32`.
+2. **Declare** a **constant** variable called `aCoolObject` with the value of { x, z: 64, complex: { foo: "bar" } }`.
 3. **Reassign** the variable `x` to the result of `x` multiplied by 2, which should result in `64`.
 4. **Print** the value of `x` to the console. Prints `64`.
 5. **Print** the value of `aCoolObject.complex` to the console. Prints `{ foo: "bar" }`.
-    * The `complex` property of `aCoolObject` is accessed and passed into the `print` built-in function.
+    * The `complex` property of `aCoolObject` is accessed and passed into the `print` function.
 
 ## Functions
 
@@ -328,6 +328,43 @@ print(add(1, 2))
 3. **Print** the result of adding `1` and `2` to the console. Prints `3`.
 
 ## Classes
+
+### Example Script 3
+
+```gigascript
+class Person {
+   public fname = "John";
+   public lname = "Doe";
+
+   public getName() {
+      const fullName = fname + " " + lname;
+      fullName
+   }
+}
+
+const human = new Person();
+
+print(human.getName())
+```
+`print(human.getName())` should output `"John Doe"`.
+
+### How Example Script 3 Works
+
+1. **Declare** a class called `Person`.
+2. Inside the class...
+   1. **Declare** a **public property** called `fname` with the value of `"John"`.
+   2. **Declare** a **public property** called `lname` with the value of `"Doe"`.
+   3. **Declare** a **public method** called `getName` with no parameters.
+   4. Inside the method...
+      1. **Declare** a **constant** variable with the name of `fullName` with the result of combining the strings `"John"`, `" "`, and `"Doe"`.
+      2. **Return** the value of `fullName`.
+3. **Declare** a **constant** variable called `human`.
+   1. **Create** a **new** _instance_ of the class `Person`.
+   2. **Assign** the returned **object value** to the variable `human`.
+4. **Print** the result of calling `human.getName()`. Prints `"John Doe"`.
+   * The `getName` method in the variable `human` is called.
+   * The method returns the full name by combining the first name (`fname`) and the last name (`lname`).
+
 
 ## Conditionals
 
