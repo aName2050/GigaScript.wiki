@@ -403,7 +403,7 @@ if(class == "computer science) {
             1. **Check** if both `passed` and `isTest` is `true` instead.
                * If true
                   1. **Print** `"passed the test!"` to the console.
-         * If all of the above are `false`
+         * If all other conditions return `false`...
             1. **Print** `"failed"` to the console.
     * If false...
        1. **Print** `"This class isn't graded yet."` to the console.
