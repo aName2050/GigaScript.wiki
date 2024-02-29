@@ -277,3 +277,39 @@ from
 ```
 
 # Examples
+You can see examples for GigaScript in this section. You can run these examples by copying the code in a `.g` file and then [running the file](https://github.com/aName2050/GigaScript/wiki/Run-GigaScript-or-GigaScript-X)
+
+## Variables
+
+### Example Script 1
+```gigascript
+let x = 32;
+const aCoolObject = { x, z: 64, complex: { foo: "bar" } };
+
+x = x * 2
+
+print(x)
+print(aCoolObject.complex)
+```
+`print(x)` should output `64`.
+`print(aCoolObject.complex)` should output `{ foo: "bar" }`.
+
+### How Example Script 1 Works
+
+1. **Create** a **mutable** variable called `x` with the value of `32`.
+2. **Create** a **constant** variable called `aCoolObject` with the value of { x, z: 64, complex: { foo: "bar" } }`.
+3. **Reassign**
+
+## Functions
+
+## Classes
+
+## Conditionals
+
+## While
+
+## For
+
+## Import
+
+## Export
