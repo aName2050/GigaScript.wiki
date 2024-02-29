@@ -157,6 +157,72 @@ if(condition) {
 > [!TIP]
 > You don't need to include an `else` statement in every conditional statement.
 
+## While Loops
+`while` loops are useful when you need to iterate over something a certain amount of times, or `while` a condition is true.
+
+### Creating a While Loop
+
+```gigascript
+while(condition){
+   code
+}
+```
+`condition` is any conditional statement that would return either `true` or `false`.
+
+> [!CAUTION]
+> It is not recommended to set `condition` to always be true, `condition` should eventually become `false` to prevent your program from becoming unstable and crashing.
+
+## For Loops
+`for` loops are useful when you need to iterate over something a variable amount of times.
+
+### Creating a For Loop
+
+```gigascript
+for(initializer; condition; modifier) {
+   code
+}
+```
+`initializer` sets a [variable](https://github.com/aName2050/GigaScript/wiki/GigaScript-Documentation#Variables).
+`condition` compares the `initializer` to a condition and continues to `code` if it returns `true`.
+`modifier` modifies the `initializer` after the `for` loop finishes an iteration.
+
+## Imports
+Importing code from other GigaScript files is useful when creating large projects.
+
+### Importing a Variable or Function
+
+```gigascript
+import aVariable from "relative/path/to/file.g"
+import aFunction from "relative/path/to/file.g"
+```
+`aVariable` and `aFunction` is the variable or function you want to import. "relative/path/to/file.g" is the path to the file, relative to the parent directory.
+
+> [!CAUTION]
+> When writing out the file path to the file, only relative paths are supported.
+> Do not include a "./" at the beginning as that will result in an error.
+
+> [!NOTE]
+> You can only import one variable/function from each file at a time, to import multiple variables/functions, use a separate `import` statement.
+
+## Exports
+Exporting variables and functions is needed to use the `import` statement.
+
+### Exporting a Variable or Function
+
+```
+let aVariable = "a value";
+func aFunction(params){
+   code
+}
+
+export aVariable;
+export aFunction;
+```
+`aVariable` and `aFunction` is the variable or function you want to export. An `export` statement can only export one value at a time.
+
+> [!IMPORTANT]
+> You **cannot** export a value that is **not** a variable or function.
+
 # Reserved Tokens
 These are tokens reserved for GigaScript that can't be used as the name of classes, functions, or variables.
 
