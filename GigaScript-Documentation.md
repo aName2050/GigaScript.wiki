@@ -254,6 +254,12 @@ break
 import
 export
 from
+try
+catch
+print
+math
+timestamp
+format
 ```
 
 > [!CAUTION]
