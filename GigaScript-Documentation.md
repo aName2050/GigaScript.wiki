@@ -67,6 +67,8 @@ func funcName(params) {
 - Must start a **letter** or an **underscore "_"**.
 `params` can be any length of parameters you need passed into your function, or no parameters at all, following the same naming rules as above.
 
+To return a value in a function, simply reference the value on the **last line of the function**.
+
 ### Calling Functions
 
 ```gigascript
@@ -298,9 +300,32 @@ print(aCoolObject.complex)
 
 1. **Create** a **mutable** variable called `x` with the value of `32`.
 2. **Create** a **constant** variable called `aCoolObject` with the value of { x, z: 64, complex: { foo: "bar" } }`.
-3. **Reassign**
+3. **Reassign** the variable `x` to the result of `x` multiplied by 2, which should result in `64`.
+4. **Print** the value of `x` to the console. Prints `64`.
+5. **Print** the value of `aCoolObject.complex` to the console. Prints `{ foo: "bar" }`.
+    * The `complex` property of `aCoolObject` is accessed and passed into the `print` built-in function.
 
 ## Functions
+
+### Example Script 2
+
+```gigascript
+func add(x, y){
+   const result = x + y;
+   result
+}
+
+print(add(1, 2))
+```
+`print(add(1, 2))` should output `3`.
+
+### How Example Script 2 Works
+
+1. **Declare** a function called `add` with parameters `x` and `y`.
+2. Inside the function...
+   1. **Declare** a **constant** variable called `result` with the value of `x` and `y` added together.
+   2. **Return** the value of `result`. 
+3. **Print** the result of adding `1` and `2` to the console. Prints `3`.
 
 ## Classes
 
