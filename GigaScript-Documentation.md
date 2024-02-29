@@ -410,8 +410,101 @@ if(class == "computer science) {
 
 ## While
 
+### Example Script 5
+
+```gigascript
+const max = 10;
+
+while(max > 0) {
+   print(max)
+   max = max - 1
+}
+```
+This should output:
+```
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+```
+to the console.
+
+### How Example Script 5 Works
+
+1. **Declare** a **constant** variable called `max` with the value of `10`.
+2. **Create** a `while` loop with the condition `max > 0`. You would read this as "while `max` is greater than `0`, do..."
+3. Inside the `while` loop...
+   1. **Print** the value of `max` to the console.
+   2. **Reassign** the value of `max` to the result of the value of `max` minus `1`.
+
 ## For
 
-## Import
+### Example Script 6
 
-## Export
+```gigascript
+for(let i = 0; i < 5; i = i + 1) {
+   print(i)
+}
+```
+This should output:
+```
+1
+2
+3
+4
+5
+```
+to the console.
+
+### How Example Script 6 Works
+
+1. **Create** a `for` loop with the **initializer** `let i = 0`, the **condition** `i < 5`, and the **modifier** of `i = i + 1`.
+   * The **initializer** is usually a **mutable** variable set to a specific value.
+      * **Declare** a **mutable** variable called `i` with the value of `0`.
+   * The **condition** usually **checks** if the **initializer** meets a certain condition.
+      * **Check** if `i` is **less than** `5`
+         * If true...
+            * Continue running the loop
+         * If false...
+            * End the loop
+   * The **modifier** usually modifies the value of the **initializer**.
+      * After the loop **finishes** an iteration...
+         * **Reassign** the value of `i` to the result of adding `1` to the value of `i`.
+2. Inside the `for` loop
+   1. **Print** the value of `i` to the console.
+
+## Import & Export
+
+### Example Script 7
+
+_main.g_
+```gigascript
+import x from "anotherFile.g"
+
+print(x)
+```
+
+_anotherFile.g_
+```gigascript
+const x = 10;
+
+export x;
+```
+`print(x)` should output `10`.
+
+### How Example Script 7 Works
+
+_main.g_
+1. **Import** the **variable** `x` from `anotherFile.g`.
+2. **Print** the value of `x` to the console. Prints `10`.
+
+_anotherFile.g_
+1. **Declare** a **constant** variable called `x` with the value `10`.
+2. **Export** the **variable** `x`.
+
