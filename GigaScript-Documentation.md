@@ -157,9 +157,13 @@ if(condition) {
 > [!TIP]
 > You don't need to include an `else` statement in every conditional statement.
 
-# Reserved Keywords
+# Reserved Tokens
+These are tokens reserved for GigaScript that can't be used as the name of classes, functions, or variables.
 
-These are reserved keywords in GigaScript that cannot be the names of any class, function, or variable.
+> [!NOTE]
+> You can use any of the reserved tokens when used inside of a string.
+
+## Reserved Keywords
 
 ```
 let
@@ -186,5 +190,24 @@ from
 
 > [!CAUTION]
 > Using any of these keywords as a class, function, or variable identifier **will** result in an error!
+
+## Reserved Symbols
+
+```
+>
+<
+==
+!=
+!
+&&
+||
+"
++
+-
+*
+/
+%
+=
+```
 
 # Examples
