@@ -258,6 +258,8 @@ messAround
 findOut
 nerd
 waffle
+timestamp
+format
 ```
 
 > [!CAUTION]
