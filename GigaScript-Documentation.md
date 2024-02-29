@@ -365,8 +365,48 @@ print(human.getName())
    * The `getName` method in the variable `human` is called.
    * The method returns the full name by combining the first name (`fname`) and the last name (`lname`).
 
-
 ## Conditionals
+
+### Example Script 4
+
+```gigascript
+let passed = true;
+let isTest = false;
+let class = "computer science";
+
+if(class == "computer science) {
+   print("in computer science!")
+   if(passed && !isTest) {
+      print("passed the homework!")
+   } else if (passed && isTest) {
+      print("passed the test!")
+   } else {
+      print("failed")
+   }
+} else {
+   print("This class isn't graded yet.")
+}
+```
+
+### How Example Script 4 Works
+
+1. **Declare** a **mutable** variable called `passed` with the value of `true`.
+2. **Declare** a **mutable** variable called `isTest` with the value of `false`.
+3. **Declare** a **mutable** variable called `class` with the value of `"computer science"`.
+4. **Check** if `class` is **equal to** `"computer science"`.
+   * If true...
+      1. **Print** `"in computer science!"` to the console.
+      2. **Check** if `passed` is `true` **and** the opposite of `isTest` is `true`
+         * If true...
+            1. **Print** `"passed the homework!"` to the console.
+         * If not true
+            1. **Check** if both `passed` and `isTest` is `true` instead.
+               * If true
+                  1. **Print** `"passed the test!"` to the console.
+         * If all of the above are `false`
+            1. **Print** `"failed"` to the console.
+    * If false...
+       1. **Print** `"This class isn't graded yet."` to the console.
 
 ## While
 
