@@ -279,7 +279,7 @@ from
 ```
 
 # Examples
-You can see examples for GigaScript in this section. You can run these examples by copying the code in a `.g` file and then [running the file](https://github.com/aName2050/GigaScript/wiki/Run-GigaScript-or-GigaScript-X)
+You can see examples for GigaScript in this section. You can run these examples by copying the code in a `.g` file and then [running the file](https://github.com/aName2050/GigaScript/wiki/Run-GigaScript-or-GigaScript%E2%80%90X)
 
 ## Variables
 
