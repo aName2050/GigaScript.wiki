@@ -79,6 +79,19 @@ funcName(params)
 - Must start a **letter** or an **underscore "_"**.
 `params` can be any length of parameters you need passed into your function, or no parameters at all, following the same naming rules as above.
 
+### Returning Values from a Function
+
+```gigascript-x
+return value;
+```
+`value` is the value you want to return;
+
+> [!CAUTION]
+> Make sure to include the `rn` keyword at the end of the return statement! Otherwise it will throw an error!
+
+> [!WARNING]
+> Don't add code after a `return` statement. When the code execution reaches a `return` statement, it will stop execution of the function and return the value.
+
 ## Classes
 
 ### Declaring a new Class
