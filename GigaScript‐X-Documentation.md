@@ -139,7 +139,7 @@ aCoolClass.publicMethod(params)
 ## Conditional Statements
 `condition` is where you would check if a condition is `nocap`. See [examples](https://github.com/aName2050/GigaScript/wiki/GigaScript-X-Documentation#Examples).
 
-### Sus Statement
+### If Statement
 
 ```gigascript-x
 sus(condition) {
@@ -147,7 +147,7 @@ sus(condition) {
 }
 ```
 
-### Sus-Imposter Statement
+### If-Else Statement
 
 ```gigascript-x
 sus(condition) {
@@ -157,7 +157,7 @@ sus(condition) {
 }
 ```
 
-### Sus-Imposter Sus-...-Imposter Statement
+### If-Else If-...-Else Statement
 
 ```gigascript-x
 sus(condition) {
